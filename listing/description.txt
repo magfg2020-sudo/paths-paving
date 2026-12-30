@@ -1,0 +1,38 @@
+Click a path and it is paved, stone by stone. Click the first point again and the whole area inside is paved.
+
+**Eight patterns.** Cobbles in rows, cobbles in arcs as in old towns, bricks, herringbone, slabs, broken flagstones, hexagons and stepping stones. Six colours, or your own material.
+
+**It fits.** Stones follow the bends of a path, are cut cleanly at every edge, and get a kerb round them.
+
+**On hills too.** Draw on terrain and every stone lies on the ground.
+
+### What's included
+
+- Path width, round corners, stone size, joints, kerb: change them at any time
+- *Uneven* and *Worn edges* make the paving new or very old
+- Pave along curves, edges or selected faces
+- Move the line later and the stones follow
+- Shows the number of stones and the square metres
+- *Make Plain Mesh* when you want to model on by hand
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Paving* tab.
+2. Press *Draw with Clicks* and click from point to point. Enter finishes a path, a click on the first point paves the area.
+3. Choose the pattern and the settings.
+
+### Good to know
+
+- Every stone is real geometry: 10 x 1.5 m of cobbles have about 35,000 faces, bricks about 8,000. For a whole town use larger stones or a texture.
+- 200 square metres of cobbles take about 5 seconds for each change.
+- Stones tilt with the ground but do not bend. Large slabs on a small hill leave steps, as in real life.
+- Outlines that cross themselves are not supported.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+
+The house, roof, door, windows, fence and people in the pictures are from our free add-ons Roofs, Doors and Windows, Railings and Fences, and Scale People. They are not included, and neither are the trees.
+
+Free for personal and commercial work.
+
+Guide, source and help: https://github.com/magfg2020-sudo/paths-paving
+
+The code was written with the help of AI and tested in Blender 4.2 LTS and 5.2 LTS. No internet connection is used.

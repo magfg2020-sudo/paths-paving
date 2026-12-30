@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "paths_paving"
+version = "1.0.0"
+name = "Paths and Paving"
+tagline = "Click a path and it is paved, stone by stone"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/paths-paving"
+tags = ["Add Mesh", "Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
