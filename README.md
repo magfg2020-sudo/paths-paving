@@ -44,7 +44,7 @@ Draw on terrain and every stone lies on it:
 - Put your own material in the slots (stones, kerb, joints) and it stays when you change settings. The attribute `stone` holds a random number for each stone, the UV map is in metres.
 - Sizes assume real units: 1 Blender unit is 1 m at the default unit scale.
 
-The other things in the pictures come from free add-ons too: [Roofs](https://github.com/magfg2020-sudo/roofs), [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows), [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences) and [Scale People](https://github.com/magfg2020-sudo/scale-people). More of them: [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights) and [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves).
+The other things in the pictures come from free add-ons too: [Roofs](https://github.com/magfg2020-sudo/roofs), [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows), [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences) and [Scale People](https://github.com/magfg2020-sudo/scale-people). More of them: [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights) and [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves). New: [Curtains and Blinds](https://github.com/magfg2020-sudo/curtains-blinds) hangs curtains at your windows.
 
 ## Tests
 
